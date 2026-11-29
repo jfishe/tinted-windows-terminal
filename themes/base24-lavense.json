@@ -1,0 +1,23 @@
+{
+    "name": "Tinty",
+    "foreground": "#bca3b2",
+    "background": "#4c143e",
+    "cursorColor": "#bca3b2",
+    "selectionBackground": "#6a2b58",
+    "black": "#4c143e",
+    "red": "#f49ab6",
+    "green": "#80d16e",
+    "yellow": "#deb250",
+    "blue": "#a3b7f3",
+    "purple": "#d0a4f0",
+    "cyan": "#54d1bc",
+    "white": "#bca3b2",
+    "brightBlack": "#773764",
+    "brightRed": "#f9c4d3",
+    "brightGreen": "#9fec8e",
+    "brightYellow": "#f4d084",
+    "brightBlue": "#c7d4f8",
+    "brightPurple": "#e2c9f6",
+    "brightCyan": "#77edd7",
+    "brightWhite": "#cdc4c9"
+}
