@@ -27,7 +27,7 @@ repos:
         types_or: [python, pyi, markdown]
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: 00decccf03213899f244ba4c8ca3b840016a20d2  # frozen: v0.3.9
+    rev: 10e90d8bc9f1e08f45b243a79d7340e6d8df4020  # frozen: v0.3.11
     hooks:
       - id: rumdl-check
         args: [--fix]
